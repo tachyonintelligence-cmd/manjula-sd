@@ -1,2 +1,5 @@
-# manjula-sd
-Digital visiting card — Manjula SD [cb:bfafdaec-ffe8-41bc-949e-0922810d6a7a]
+# Manjula SD — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/manjula-sd/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
